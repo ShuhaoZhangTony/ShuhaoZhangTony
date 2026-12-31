@@ -15,6 +15,6 @@ I am a [professor](https://me.sage.org.ai/en.html) in the School of Computer Sci
 
 ## Research and teaching
 
-[个人主页](https://me.sage.org.ai/) · [Publications](https://me.sage.org.ai/publications.html) · [IntelliStream](https://lab.sage.org.ai/#hust) · [SAGE](https://github.com/RIDE-Lab/SAGE) · [Courses](https://me.sage.org.ai/en.html#resources)
+[个人主页](https://me.sage.org.ai/) · [Publications](https://me.sage.org.ai/publications.html) · [IntelliStream](https://lab.sage.org.ai/#hust) · [SAGE](https://sage.org.ai/) · [Courses](https://me.sage.org.ai/en.html#resources)
 
 I previously held assistant professorships at NTU and SUTD and a postdoctoral position at TU Berlin. I received my PhD from NUS and B.Eng. from NTU.
